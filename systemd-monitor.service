@@ -4,9 +4,7 @@ Wants=network-online.target
 After=network-online.target
 
 [Service]
-Type=simple
-User=systemd-monitor
-Group=systemd-monitor
+Type=DynamicUser
 StateDirectory=systemd-monitor
 EnvironmentFile=/etc/systemd-monitor.env
 ExecStart=/usr/local/bin/systemd-monitor
